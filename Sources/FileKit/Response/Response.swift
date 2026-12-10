@@ -17,21 +17,6 @@ public extension File {
     }
 }
 
-/// 文件操作结果的状态定义
-extension File.Response {
-    enum Status {
-        /// 操作成功
-        case success
-
-        /// 文件操作失败
-        ///
-        /// - Parameters:
-        ///   - error: 操作过程中发生的错误
-        ///   - url: 发生错误时对应的文件 URL，可以为 `nil`
-        case failed(Error, URL?)
-    }
-}
-
 /// 文件操作结果的创建方法
 extension File.Response {
     /// 根据指定状态初始化操作结果

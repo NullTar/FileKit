@@ -1,5 +1,5 @@
 //
-//  Logger.swift
+//  Logging.swift
 //  FileKit
 //
 //  Created by NullSilck on 2026/11/18.
@@ -11,4 +11,3 @@ public protocol FileLogging: Sendable {
     static func log(_ error: Error, url: URL?)
     static func log(_ message: String)
 }
-
