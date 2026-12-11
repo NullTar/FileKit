@@ -25,8 +25,6 @@ Paste repo url: `https://github.com/NullTar/FileKit.git`
 
 ## Logging
 
-@available(iOS 18.0, *)
-
 FileKit provides a customizable logging interface through the FileLogging protocol.
 
 Instead of depending on a specific logging framework, FileKit allows developers to provide their own logging implementation.
